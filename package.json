@@ -1,0 +1,19 @@
+{
+  "name": "pre-entrega",
+  "version": "1.0.0",
+  "description": "Pre-Entrega Backend NodeJS",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Gustavo Caravajal Laura",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
